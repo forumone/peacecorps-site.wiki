@@ -10,6 +10,9 @@ Enter in your *username* (typically your email address, eg. sean.herron@gsa.gov)
 ### Forgotten Password
 If you've forgotten your password, you'll need to contact the CMS administrator ([kgallagher@peacecorps.gov](mailto:kgallagher@peacecorps.gov)) in order to have it reset.
 
+### Changing Your Password
+If you need to change your password, you may do so via clicking "Change Password" in the upper-right hand corner of every page in the CMS control panel.
+
 ### Password Requirements
 When you receive your new password, or when you change your password, you'll need to follow these password requirements:
 
