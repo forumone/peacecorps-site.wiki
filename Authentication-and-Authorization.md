@@ -28,7 +28,20 @@ Click **Save**, and you'll be brought to a screen asking for additional informat
 
 - **First Name**: Enter the user's first name
 - **Last Name**: Enter the user's last name
-- **Email address*: Enter the user's email address
+- **Email address**: Enter the user's email address
 - Ensure **Staff Status** is checked
 - Ensure **Superuser status** is checked
 - Click **Save** to complete the process
+
+### Changing a user's password
+To change a user password, click on their email address from the Users page to get to the "Change User" page. From there, you'll see a link to change their password ("Raw passwords are not stored, so there is no way to see this user's password, but you can change the password **using this form**.")
+
+![Change Password text](images/change_password.png)
+
+The new password for the user must follow the standard [Password Requirements](https://github.com/18F/peacecorps-site/wiki/Getting-Started#password-requirements). If you need help generating a password, we recommend using https://lastpass.com/generatepassword.php to make one.
+
+**Important Note**: You should never send a user their password via email. Instead, we recommend using a service like https://fugacious.18f.us/ to generate a temporary "secret message" that can contain the password, and emailing them a link to the message.
+
+### Deleting a User
+To delete a user, click on their email address from the Users page to get to the "Change User" page. From there, scroll to the bottom of the page, where you'll see a "Delete" link.
+![Delete User](images/delete_user.png)
