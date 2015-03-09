@@ -29,3 +29,5 @@ Once logged in, you'll be presented with the _Home Page_. The home page contains
 - **Peacecorps**, which contains everything needed to manage the content of the site.
 
 ![Home Page](images/homepage.png)
+
+The detail and functionality of each of these sections is detailed to the right.
