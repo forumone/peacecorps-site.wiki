@@ -24,3 +24,5 @@ Once logged in, you'll be presented with the _Home Page_. The home page contains
 
 - **Authentication and Authorization**, which allows you to control users of the system.
 - **Peacecorps**, which contains everything needed to manage the content of the site.
+
+![Home Page](images/homepage.png)
