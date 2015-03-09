@@ -2,4 +2,3 @@ Welcome to the new _beta.peacecorps.gov_ documentation guide! This site is desig
 
 ## Logging In
 To log in to the CMS, go to [https://admin.beta.peacecorps.gov/admin/](https://admin.beta.peacecorps.gov/admin/). You'll be presented with a screen that looks like this:
-
