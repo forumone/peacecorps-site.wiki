@@ -8,7 +8,7 @@ To log in to the CMS, go to [https://admin.beta.peacecorps.gov/admin/](https://a
 Enter in your *username* (typically your email address, eg. sean.herron@gsa.gov) and your *password*.
 
 ### Forgotten Password
-If you've forgotten your password, you'll need to contact the CMS administrator ([mailto:kgallagher@peacecorps.gov](kgallagher@peacecorps.gov)) in order to have it reset.
+If you've forgotten your password, you'll need to contact the CMS administrator ([kgallagher@peacecorps.gov](mailto:kgallagher@peacecorps.gov)) in order to have it reset.
 
 ### Password Requirements
 When you receive your new password, or when you change your password, you'll need to follow these password requirements:
