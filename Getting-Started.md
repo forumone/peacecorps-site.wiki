@@ -22,5 +22,5 @@ When you receive your new password, or when you change your password, you'll nee
 ## The Home Page
 Once logged in, you'll be presented with the _Home Page_. The home page contains everything you'll need to control various aspects of the site. It is broken in to two major sections:
 
-**Authentication and Authorization**, which allows you to control users of the system;
-**Peacecorps**, which contains everything needed to manage the content of the site.
+- **Authentication and Authorization**, which allows you to control users of the system.
+- **Peacecorps**, which contains everything needed to manage the content of the site.
