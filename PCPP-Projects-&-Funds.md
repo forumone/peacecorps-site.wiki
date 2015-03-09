@@ -1,0 +1,1 @@
+Projects and Funds are imported from Odyssey (Peace Corps' internal financial management system) on a regular basis. 
