@@ -37,11 +37,9 @@ On this page, you'll see a number of fields, many of which are pre-populated by 
 ![Account Info](images/account_info.png)
 
 - **Account**: Pre-populated from Odyssey, represents the account number of the project
-
-##### Overflow
-The account donations should be sent to once the project's maximum funding is reached. Defaults to the project's sector
-- `Country` prepopulated from Odyssey, represents the country the project occurs in
-- `Funded Status` shows if the project has been fully funded or can still accept contributions
+- **Overflow**: The account donations should be sent to once the project's maximum funding is reached. Defaults to the project's sector.
+- **Country**: Prepopulated from Odyssey, represents the country the project occurs in.
+- **Funded Status**: Shows if the project has been fully funded or can still accept contributions.
 
 **Volunteer Info**
 - `Volunteer Name` prepopulated from Odyssey, contains the last name and first initial of the Volunteer
