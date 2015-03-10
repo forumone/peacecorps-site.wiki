@@ -36,9 +36,7 @@ On this page, you'll see a number of fields, many of which are pre-populated by 
 #### Account Info
 ![Account Info](images/account_info.png)
 
-##### Account
-_Pre-populated from Odyssey_
-Represents the account number of the project
+- **Account**: Pre-populated from Odyssey, represents the account number of the project
 
 ##### Overflow
 The account donations should be sent to once the project's maximum funding is reached. Defaults to the project's sector
