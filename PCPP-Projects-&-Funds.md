@@ -17,6 +17,7 @@ In this example, we'll walk through the steps needed to make a **new** PCPP Proj
 ### Accounts, Projects, and Campaigns
 Under `Accounts`, a new line item will be created for the specific code of the project or fund:
 ![Account Entry](images/account.png)
+
 The `Account` entry contains information on the _financial status_ of the project or fund, such as the current monetary amount collected, the goal, and the community contribution. _Everything in this entry is overwritten by Odyssey updates_. Only in extreme circumstances should anything in the `account` entry be touched, and it should always be done in coordination with a developer.
 
 The other entry that is automatically created depends on the type of account. PCPP Projects receive an entry in `Projects`, and everything else (eg. Memorial Funds, Country Funds, Sector Funds, etc) receive an entry in `Campaigns`. 
