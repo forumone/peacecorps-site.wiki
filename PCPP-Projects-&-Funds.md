@@ -22,6 +22,22 @@ The `Account` entry contains information on the _financial status_ of the projec
 
 The other entry that is automatically created depends on the type of account. PCPP Projects receive an entry in `Projects`, and everything else (eg. Memorial Funds, Country Funds, Sector Funds, etc) receive an entry in `Campaigns`. 
 
-#### Note
 Data within `Projects` and `Campaigns` is _initially populated_ by data from Odyssey, but any changes after the initial population will not be transferred from Odyssey to the CMS. You'll need to make all edits in `Projects` and `Campaigns` within the CMS in order for them to take effect.
 
+4a. If the newly imported item is a `Project, you'll need to open the `Projects` page and find it in the list. You can search by Account Number or Project Title in the search bar at the top.
+
+![Projects Page](images/projects.png)
+
+Once you find the relevant project, click on the account number to be taken to the Change Project page:
+![Change Project Page](images/change_project.png)
+
+On this page, you'll see a number of fields, many of which are pre-populated by Odyssey:
+
+**Account Info**
+- `Account` _(prepopulated from Odyssey, represents the account number of the project)
+- `Overflow` _(the account donations should be sent to once the project's maximum funding is reached. Defaults to the project's sector)_
+- `Country` _(prepopulated from Odyssey, represents the country the project occurs in)_
+- `Funded Status` _(shows if the project has been fully funded or can still accept contributions)_
+
+**Volunteer Info**
+- `Volunteer Name` _(prepopulated from Odyssey, contains the last name and first initial of the Volunteer)
