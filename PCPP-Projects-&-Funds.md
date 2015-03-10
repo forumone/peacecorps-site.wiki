@@ -33,9 +33,13 @@ Once you find the relevant project, click on the account number to be taken to t
 
 On this page, you'll see a number of fields, many of which are pre-populated by Odyssey:
 
-**Account Info**
-- `Account` prepopulated from Odyssey, represents the account number of the project
-- `Overflow` the account donations should be sent to once the project's maximum funding is reached. Defaults to the project's sector
+#### Account Info
+
+##### Account
+Prepopulated from Odyssey, represents the account number of the project
+
+##### Overflow
+The account donations should be sent to once the project's maximum funding is reached. Defaults to the project's sector
 - `Country` prepopulated from Odyssey, represents the country the project occurs in
 - `Funded Status` shows if the project has been fully funded or can still accept contributions
 
