@@ -14,7 +14,7 @@ In this example, we'll walk through the steps needed to make a **new** PCPP Proj
 2. Oddysey will provide an update to the CMS within the hour with the new project or fund data.
 3. Once this happens, two new entries will appear in the CMS, one in `Accounts` and one in either `Projects` or `Campaigns`.
 
- Under `Accounts`, a new line item will be created for the specific code of the project or fund:
+Under `Accounts`, a new line item will be created for the specific code of the project or fund:
 ![Account Entry](images/account.png)
 The `Account` entry contains information on the _financial status_ of the project or fund, such as the current monetary amount collected, the goal, and the community contribution. _Everything in this entry is overwritten by Odyssey updates_. Only in extreme circumstances should anything in the `account` entry be touched, and it should always be done in coordination with a developer.
 
