@@ -14,4 +14,4 @@
 - [Issues](https://github.com/18F/peacecorps-site/wiki/PCPP-Projects-&-Funds#issues)
   + [Creating or Editing Issues](https://github.com/18F/peacecorps-site/wiki/Creating-or-Editing-Issues)
 - [Creating a New PCPP Project](https://github.com/18F/peacecorps-site/wiki/Creating-a-New-PCPP-Project)
-- [Creating a New PCPP Campaign](https://github.com/18F/peacecorps-site/wiki/PCPP-Projects-&-Funds#creating-a-new-pcpp-campaign)
+- [Creating a New PCPP Campaign](https://github.com/18F/peacecorps-site/wiki/Creating-a-New-PCPP-Campaign)
