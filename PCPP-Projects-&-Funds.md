@@ -43,7 +43,7 @@ On this page, you'll see a number of fields, many of which are pre-populated by 
 ![Volunteer Info](images/volunteer_info.png)
 - **Volunteer Name**: Pre-populated from Odyssey, contains the last name and first initial of the Volunteer.
 - **Volunteer Home State**: Pre-populated from Odyssey, contains the US State the Volunteer comes from.
-- **Volunteer Picture: Optional photo of the Volunteer. When provided, it will show up next to their name throughout the site. If no picture is provided, an alternate (such as a map of the country they are serving in) is shown. Uploaded images should be **175px by 175px**. For instructions on uploading a photo, see the appendix.
+- **Volunteer Picture**: Optional photo of the Volunteer. When provided, it will show up next to their name throughout the site. If no picture is provided, an alternate (such as a map of the country they are serving in) is shown. Uploaded images should be **175px by 175px**. For instructions on uploading a photo, see the appendix.
 ![Volunteer Picture](images/volunteer_picture.png)
 
 #### Media
