@@ -59,6 +59,8 @@ On this page, you'll see a number of fields, many of which are pre-populated by 
 - **Abstract**: A shorter version of the description, max of 255 characters.
 - **Published**: By default this is "off". Checking the published button makes the project visible on the website.  
 
+Click `Save` and the project will be live on the website, assuming `Published` has been selected.
+***
 
 ## Creating a New PCPP Campaign
 In this example, we'll walk through the steps needed to make a **new** PCPP Campaign appear on the website. A campaign is anything that is _not_ a project. For instance, Country Funds, Sector Funds, and the Peace Corps Fund are all campaigns.
@@ -68,37 +70,35 @@ In this example, we'll walk through the steps needed to make a **new** PCPP Camp
 3. Once this happens, two new entries will appear in the CMS, one in `Accounts` and in either `Campaigns`.
 4. Open the `Campaigns` page and find it in the list. You can search by Account Number or Campaign Title in the search bar at the top.
 
-![Projects Page](images/campaigns.png)
+![Campaigns Page](images/campaigns.png)
 
-Once you find the relevant project, click on the account number to be taken to the Change Project page:
-![Change Project Page](images/change_project.png)
+Once you find the relevant campaign, click on the account number to be taken to the Change Campaign page:
+![Change Campaign Page](images/change_campaign.png)
 
 On this page, you'll see a number of fields, many of which are pre-populated by Odyssey:
 
-#### Account Info
-![Account Info](images/account_info.png)
+#### Info
+![Campaign Info](images/campaign_info.png)
 
-- **Account**: Pre-populated from Odyssey, represents the account number of the project
-- **Overflow**: The account donations should be sent to once the project's maximum funding is reached. Defaults to the project's sector.
-- **Country**: Prepopulated from Odyssey, represents the country the project occurs in.
-- **Funded Status**: Shows if the project has been fully funded or can still accept contributions.
+- **Account**: Pre-populated from Odyssey, represents the account number of the campaign
+- **Name**: Prepopulated from Odyssey, represents the name of the campaign.
+- **Campaign Type**: Prepopulated from Odyssey, the type of campaign. Can be one of the following:
+  + Country - a country fund
+  + General - The Peace Corps Fund _or_ the PCPP General/Global Fund
+  + Sector - a sector fund
+  + Memorial - a memorial fund
+  + Other - an other type, for instance Let Girls Learn
+- **Country**: If the campaign is associated with a specific country, click the magnifying glass to select the corresponding country. This is pre-populated for Country funds.
+- **Icon**: An icon image that can be used to represent the campaign. For instance, this is typically an image of the Volunteer in Memorial Funds. Should be **120px by 120px**. For instructions on uploading a photo, see the appendix.
+- **Featured Image**: This is the image that appears at the top of the Campaign's page. If no picture is provided, a default alternate is shown. Uploaded images should be **1100px wide by 454px tall**. For instructions on uploading a photo, see the appendix.
 
-#### Volunteer Info
-![Volunteer Info](images/volunteer_info.png)
-- **Volunteer Name**: Pre-populated from Odyssey, contains the last name and first initial of the Volunteer.
-- **Volunteer Home State**: Pre-populated from Odyssey, contains the US State the Volunteer comes from.
-- **Volunteer Picture**: Optional photo of the Volunteer. When provided, it will show up next to their name throughout the site. If no picture is provided, an alternate (such as a map of the country they are serving in) is shown. Uploaded images should be **175px by 175px**. For instructions on uploading a photo, see the appendix.
-![Volunteer Picture](images/volunteer_picture.png)
-
-#### Media
-![Project Media Admin](images/project_media.png)
-- **Featured Image**: This is the image that appears at the top of the Project's page. If no picture is provided, a default alternate is shown. Uploaded images should be **1100px wide by 454px tall**. For instructions on uploading a photo, see the appendix.
-
-#### Project Info
-![Project Info Page](images/project_info.png)
-- **Title**: The title of the project, imported from Odyssey
-- **Tagline**: A shorter title, specifically used in areas where the full title may not work well. If the project is featured, this is used as the title on the homepage.
-- **Slug**: Automatically generated from the Title, this will be the URL of the project page. It is suggested to not edit this.
+#### Text
+![Campaign Text](images/campaign_text.png)
+- **Slug**: Automatically generated from the Title, this will be the URL of the campaign page. It is suggested to not edit this.
 - **Description**: The description is automatically imported from Odyssey, and uses a simple editor to provide rich text and imagery. For more on the functionality of the Description field, see "Using Sir Trevor"
 - **Abstract**: A shorter version of the description, max of 255 characters.
-- **Published**: By default this is "off". Checking the published button makes the project visible on the website.  
+- **Tagline**: A shorter title, specifically used in areas where the full title may not work well.
+- **Call**: A Call to action for buttons prompting the user to continue on. For instance, for Let Girls Learn, this is set to "DONATE NOW".
+- **Published**: By default this is "off". Checking the published button makes the campaign visible on the website.
+
+Click `Save` and the project will be live on the website, assuming `Published` has been selected.
