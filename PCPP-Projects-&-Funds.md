@@ -21,9 +21,7 @@ Campaigns and Projects also may belong to an "Issue". An issue is a broad catego
 
 ![Issue Sorter](images/issue_sorter.png)
 
-### Creating or Editing Issues
-To create or edit an Issue, select `Issues` from the CMS main page. You can either click on a issue name, or click "Add Issue" in the upper right to add a new issue.
-![Issues](images/issues.png)
+See [Creating or Editing Issues](https://github.com/18F/peacecorps-site/wiki/Creating-or-Editing-Issues) for more information on Issue management.
 
 ## Creating a New PCPP Project
 In this example, we'll walk through the steps needed to make a **new** PCPP Project appear on the website.
