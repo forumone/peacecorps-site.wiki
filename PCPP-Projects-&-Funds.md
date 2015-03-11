@@ -7,16 +7,8 @@ Projects and Fund data is imported from Odyssey (Peace Corps' internal financial
 
 It's important to remember this simple distinction between the role of Odyssey and the role of the CMS: Odyssey is used primarily to provide _financial information_ to the system, while the CMS is used to provide _content and contextual information_ about the project or fund.
 
-## Creating a New PCPP Project or Fund
-In this example, we'll walk through the steps needed to make a **new** PCPP Project or Fund appear on the website.
-
-1. Create the PCPP Project or Fund inside Odyssey, using the existing process.
-2. Oddysey will provide an update to the CMS within the hour with the new project or fund data.
-3. Once this happens, two new entries will appear in the CMS, one in `Accounts` and one in either `Projects` or `Campaigns`. This is explained in detail below:
-
-### Accounts, Projects, and Campaigns
-Under `Accounts`, a new line item will be created for the specific code of the project or fund:
-![Account Entry](images/account.png)
+## Accounts, Projects, and Campaigns
+Within the CMS, there are three concepts relating to items imported from Odyssey: `Accounts`, `Projects`, and `Campaigns`. Each item has a corresponding `Account`, and depending on the nature of the item also has either a `Project` or `Campaign` associated with it.
 
 The `Account` entry contains information on the _financial status_ of the project or fund, such as the current monetary amount collected, the goal, and the community contribution. _Everything in this entry is overwritten by Odyssey updates_. Only in extreme circumstances should anything in the `account` entry be touched, and it should always be done in coordination with a developer.
 
@@ -24,7 +16,13 @@ The other entry that is automatically created depends on the type of account. PC
 
 Data within `Projects` and `Campaigns` is _initially populated_ by data from Odyssey, but any changes after the initial population will not be transferred from Odyssey to the CMS. You'll need to make all edits in `Projects` and `Campaigns` within the CMS in order for them to take effect.
 
-4a. If the newly imported item is a `Project, you'll need to open the `Projects` page and find it in the list. You can search by Account Number or Project Title in the search bar at the top.
+## Creating a New PCPP Project
+In this example, we'll walk through the steps needed to make a **new** PCPP Project appear on the website.
+
+1. Create the PCPP Project inside Odyssey, using the existing process.
+2. Oddysey will provide an update to the CMS within the hour with the new project data.
+3. Once this happens, two new entries will appear in the CMS, one in `Accounts` and in either `Projects`.
+4. Open the `Projects` page and find it in the list. You can search by Account Number or Project Title in the search bar at the top.
 
 ![Projects Page](images/projects.png)
 
@@ -41,5 +39,22 @@ On this page, you'll see a number of fields, many of which are pre-populated by 
 - **Country**: Prepopulated from Odyssey, represents the country the project occurs in.
 - **Funded Status**: Shows if the project has been fully funded or can still accept contributions.
 
-**Volunteer Info**
-- `Volunteer Name` prepopulated from Odyssey, contains the last name and first initial of the Volunteer
+#### Volunteer Info
+![Volunteer Info](images/volunteer_info.png)
+- **Volunteer Name**: Pre-populated from Odyssey, contains the last name and first initial of the Volunteer.
+- **Volunteer Home State**: Pre-populated from Odyssey, contains the US State the Volunteer comes from.
+- **Volunteer Picture: Optional photo of the Volunteer. When provided, it will show up next to their name throughout the site. If no picture is provided, an alternate (such as a map of the country they are serving in) is shown. Uploaded images should be **175px by 175px**. For instructions on uploading a photo, see the appendix.
+![Volunteer Picture](images/volunteer_picture.png)
+
+#### Media
+![Project Media Admin](images/project_media.png)
+- **Featured Image**: This is the image that appears at the top of the Project's page. If no picture is provided, a default alternate is shown. Uploaded images should be **1100px wide by 454px tall**. For instructions on uploading a photo, see the appendix.
+
+#### Project Info
+![Project Info Page](images/project_info.png)
+- **Title**: The title of the project, imported from Odyssey
+- **Tagline**: A shorter title, specifically used in areas where the full title may not work well. If the project is featured, this is used as the title on the homepage.
+- **Slug**: Automatically generated from the Title, this will be the URL of the project page. It is suggested to not edit this.
+- **Description**: The description is automatically imported from Odyssey, and uses a simple editor to provide rich text and imagery. For more on the functionality of the Description field, see "Using Sir Trevor"
+- **Abstract**: A shorter version of the description, max of 255 characters.
+- **Published**: By default this is "off". Checking the published button makes the project visible on the website.  
