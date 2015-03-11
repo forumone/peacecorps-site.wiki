@@ -26,4 +26,5 @@ You can provide a number of information items:
 ```
 - **Icon Background**: The _background_ image that should be used behind the SVG icon. This should be 237px by 237px. When used together with the Icon SVG, it will render on the site like this:
 ![Issue Icon](images/issue_icon.png) 
+
 - **Campaigns**: An assortment of Sectors to associate with this Issue. Items on the left represent all potential Sectors that could be potentially associated, items on the right represent those that are chosen. You can select a sector and use the left/right arrow icons in the middle to move between the two.
