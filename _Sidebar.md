@@ -11,5 +11,7 @@
 ***
 **[PCPP Projects and Funds](https://github.com/18F/peacecorps-site/wiki/PCPP-Projects-&-Funds)**
 - [Accounts, Projects, and Campaigns](https://github.com/18F/peacecorps-site/wiki/PCPP-Projects-&-Funds#accounts-projects-and-campaigns)
+- [Issues](https://github.com/18F/peacecorps-site/wiki/PCPP-Projects-&-Funds#issues)
+  + [Creating or Editing Issues](https://github.com/18F/peacecorps-site/wiki/Creating-or-Editing-Issues)
 - [Creating a New PCPP Project](https://github.com/18F/peacecorps-site/wiki/PCPP-Projects-&-Funds#creating-a-new-pcpp-project)
 - [Creating a New PCPP Campaign](https://github.com/18F/peacecorps-site/wiki/PCPP-Projects-&-Funds#creating-a-new-pcpp-campaign)
