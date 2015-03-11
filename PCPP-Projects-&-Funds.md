@@ -16,6 +16,15 @@ The other entry that is automatically created depends on the type of account. PC
 
 Data within `Projects` and `Campaigns` is _initially populated_ by data from Odyssey, but any changes after the initial population will not be transferred from Odyssey to the CMS. You'll need to make all edits in `Projects` and `Campaigns` within the CMS in order for them to take effect.
 
+## Issues
+Campaigns and Projects also may belong to an "Issue". An issue is a broad categorization of themes, for instance, "Agriculture", "Health", or "Education". They don't need to map to specific sectors, however, each project or campaign **must** belong to at least one issue. Issues are primarily used in the sorter to help with project navigation:
+
+![Issue Sorter](images/issue_sorter.png)
+
+### Creating or Editing Issues
+To create or edit an Issue, select `Issues` from the CMS main page. You can either click on a issue name, or click "Add Issue" in the upper right to add a new issue.
+![Issues](images/issues.png)
+
 ## Creating a New PCPP Project
 In this example, we'll walk through the steps needed to make a **new** PCPP Project appear on the website.
 
